@@ -21,7 +21,7 @@
                 "open_issues": 3,
                 "owner": "kodecocodes",
                 "repo": "c-sharp-style-guide",
-                "stars": 501,
+                "stars": 500,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -46,10 +46,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-11-27T14:19:47Z",
-                "open_issues": 28,
+                "open_issues": 27,
                 "owner": "bbatsov",
                 "repo": "clojure-style-guide",
-                "stars": 4096,
+                "stars": 4100,
                 "topics": [
                   "clojure",
                   "style-guide",
@@ -81,7 +81,7 @@
                 "open_issues": 8,
                 "owner": "christopheradams",
                 "repo": "elixir_style_guide",
-                "stars": 4425,
+                "stars": 4426,
                 "topics": [
                   "elixir",
                   "elixir-lang",
@@ -142,7 +142,7 @@
                 "open_issues": 5,
                 "owner": "inaka",
                 "repo": "erlang_guidelines",
-                "stars": 639,
+                "stars": 638,
                 "topics": [
                   "erlang",
                   "guidelines",
@@ -171,10 +171,10 @@
                 "language": "Makefile",
                 "license": "NOASSERTION",
                 "last_commit": "2026-04-28T17:18:05Z",
-                "open_issues": 93,
+                "open_issues": 94,
                 "owner": "golang-standards",
                 "repo": "project-layout",
-                "stars": 56756,
+                "stars": 56765,
                 "topics": [
                   "go",
                   "golang",
@@ -201,7 +201,7 @@
                 "open_issues": 39,
                 "owner": "uber-go",
                 "repo": "guide",
-                "stars": 17806,
+                "stars": 17834,
                 "topics": [
                   "best-practices",
                   "go",
@@ -231,10 +231,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2026-04-16T19:24:09Z",
-                "open_issues": 170,
+                "open_issues": 172,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148016,
+                "stars": 147993,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -270,7 +270,7 @@
                 "open_issues": 125,
                 "owner": "ryanmcdermott",
                 "repo": "clean-code-javascript",
-                "stars": 94681,
+                "stars": 94629,
                 "topics": [
                   "best-practices",
                   "clean-architecture",
@@ -299,7 +299,7 @@
                 "open_issues": 4,
                 "owner": "mgechev",
                 "repo": "angularjs-style-guide",
-                "stars": 4908,
+                "stars": 4904,
                 "topics": [
                   "angularjs",
                   "best-practices"
@@ -360,11 +360,11 @@
                 "id": 35969061,
                 "language": "Emacs Lisp",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-19T17:48:54Z",
-                "open_issues": 85,
+                "last_commit": "2026-12-31T01:19:02Z",
+                "open_issues": 87,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 39900,
+                "stars": 40007,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -392,11 +392,11 @@
                 "id": 35969061,
                 "language": "Emacs Lisp",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-19T17:48:54Z",
-                "open_issues": 85,
+                "last_commit": "2026-12-31T01:19:02Z",
+                "open_issues": 87,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 39900,
+                "stars": 40007,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -428,7 +428,7 @@
                 "open_issues": 30,
                 "owner": "piotrplenik",
                 "repo": "clean-code-php",
-                "stars": 12457,
+                "stars": 12448,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -456,7 +456,7 @@
                 "open_issues": 77,
                 "owner": "rubocop",
                 "repo": "ruby-style-guide",
-                "stars": 16537,
+                "stars": 16540,
                 "topics": [
                   "rubocop",
                   "ruby",
@@ -481,7 +481,7 @@
                 "open_issues": 17,
                 "owner": "airbnb",
                 "repo": "ruby",
-                "stars": 3884,
+                "stars": 3883,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -505,11 +505,11 @@
                 "id": 724712,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T11:27:23Z",
-                "open_issues": 12637,
+                "last_commit": "2027-01-01T20:23:56Z",
+                "open_issues": 12896,
                 "owner": "rust-lang",
                 "repo": "rust",
-                "stars": 122827,
+                "stars": 122739,
                 "topics": [
                   "compiler",
                   "language",
@@ -562,7 +562,7 @@
                 "open_issues": 18,
                 "owner": "databricks",
                 "repo": "scala-style-guide",
-                "stars": 2808,
+                "stars": 2803,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -590,7 +590,7 @@
                 "open_issues": 3,
                 "owner": "transmissions11",
                 "repo": "solcurity",
-                "stars": 2182,
+                "stars": 2179,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -618,7 +618,7 @@
                 "open_issues": 15,
                 "owner": "kodecocodes",
                 "repo": "swift-style-guide",
-                "stars": 13139,
+                "stars": 13141,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -639,7 +639,7 @@
                 "open_issues": 5,
                 "owner": "linkedin",
                 "repo": "swift-style-guide",
-                "stars": 1453,
+                "stars": 1455,
                 "topics": [
                   "ios",
                   "style-guide",
@@ -673,11 +673,11 @@
                 "id": 36502,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T16:49:03Z",
+                "last_commit": "2026-12-25T14:48:25Z",
                 "open_issues": 426,
                 "owner": "git",
                 "repo": "git",
-                "stars": 64596,
+                "stars": 65070,
                 "topics": [
                   "c",
                   "hacktoberfest",
@@ -702,7 +702,7 @@
                 "open_issues": 0,
                 "owner": "agis",
                 "repo": "git-style-guide",
-                "stars": 5101,
+                "stars": 5100,
                 "topics": [
                   "git",
                   "style",
@@ -735,7 +735,7 @@
                 "open_issues": 39,
                 "owner": "PoshCode",
                 "repo": "PowerShellPracticeAndStyle",
-                "stars": 2446,
+                "stars": 2447,
                 "topics": [
                   "best-practices",
                   "conventions",
@@ -776,7 +776,7 @@
                 "open_issues": 11,
                 "owner": "ribot",
                 "repo": "android-guidelines",
-                "stars": 4980,
+                "stars": 4975,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -800,11 +800,11 @@
                 "id": 96641209,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-07-21T07:59:55Z",
-                "open_issues": 2,
+                "last_commit": "2026-12-28T12:21:50Z",
+                "open_issues": 3,
                 "owner": "shieldfy",
                 "repo": "API-Security-Checklist",
-                "stars": 23377,
+                "stars": 23398,
                 "topics": [
                   "api",
                   "jwt",
@@ -827,10 +827,10 @@
                 "language": null,
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-30T20:17:50Z",
-                "open_issues": 183,
+                "open_issues": 181,
                 "owner": "microsoft",
                 "repo": "api-guidelines",
-                "stars": 23365,
+                "stars": 23370,
                 "topics": [
                   "api",
                   "guidelines",
@@ -859,11 +859,11 @@
                 "id": 107111421,
                 "language": "MDX",
                 "license": "MIT",
-                "last_commit": "2026-10-31T05:44:22Z",
-                "open_issues": 24,
+                "last_commit": "2026-12-06T02:09:53Z",
+                "open_issues": 41,
                 "owner": "thedaviddias",
                 "repo": "Front-End-Checklist",
-                "stars": 74908,
+                "stars": 75128,
                 "topics": [
                   "ai-agent",
                   "ai-agents",
@@ -900,7 +900,7 @@
                 "open_issues": 5,
                 "owner": "bendc",
                 "repo": "frontend-guidelines",
-                "stars": 9132,
+                "stars": 9140,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -921,7 +921,7 @@
                 "open_issues": 23,
                 "owner": "airbnb",
                 "repo": "css",
-                "stars": 6959,
+                "stars": 6951,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -942,7 +942,7 @@
                 "open_issues": 18,
                 "owner": "polarmobile",
                 "repo": "coffeescript-style-guide",
-                "stars": 1626,
+                "stars": 1625,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -959,8 +959,8 @@
                 "id": 90132739,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-12-01T18:54:36Z",
-                "open_issues": 6,
+                "last_commit": "2027-01-01T18:39:15Z",
+                "open_issues": 3,
                 "owner": "marcobiedermann",
                 "repo": "html-style-guide",
                 "stars": 41,
@@ -993,10 +993,10 @@
                 "language": "JavaScript",
                 "license": null,
                 "last_commit": "2021-01-24T03:40:33Z",
-                "open_issues": 17,
+                "open_issues": 18,
                 "owner": "felixge",
                 "repo": "node-style-guide",
-                "stars": 4981,
+                "stars": 4980,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -1049,10 +1049,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-12-09T07:59:04Z",
-                "open_issues": 16,
+                "open_issues": 19,
                 "owner": "elsewhencode",
                 "repo": "project-guidelines",
-                "stars": 29402,
+                "stars": 29379,
                 "topics": [
                   "best-practices",
                   "guidelines",
@@ -1076,11 +1076,11 @@
                 "id": 513154248,
                 "language": "CodeQL",
                 "license": "MIT",
-                "last_commit": "2026-12-01T18:59:54Z",
-                "open_issues": 156,
+                "last_commit": "2026-12-22T19:35:02Z",
+                "open_issues": 165,
                 "owner": "github",
                 "repo": "codeql-coding-standards",
-                "stars": 235,
+                "stars": 238,
                 "topics": [
                   "autosar",
                   "cert",
@@ -1118,11 +1118,11 @@
             "id": 6731432,
             "language": "Haskell",
             "license": "GPL-3.0",
-            "last_commit": "2026-12-02T08:04:56Z",
-            "open_issues": 1052,
+            "last_commit": "2026-12-09T15:10:54Z",
+            "open_issues": 1101,
             "owner": "koalaman",
             "repo": "shellcheck",
-            "stars": 40411,
+            "stars": 40696,
             "topics": [
               "bash",
               "developer-tools",
@@ -1146,11 +1146,11 @@
             "id": 24063576,
             "language": "JavaScript",
             "license": "MIT",
-            "last_commit": "2026-12-02T01:05:34Z",
-            "open_issues": 413,
+            "last_commit": "2026-12-31T17:55:21Z",
+            "open_issues": 407,
             "owner": "semantic-release",
             "repo": "semantic-release",
-            "stars": 24218,
+            "stars": 24263,
             "topics": [
               "automation",
               "changelog",
@@ -1181,10 +1181,10 @@
             "language": "PHP",
             "license": "BSD-3-Clause",
             "last_commit": "2024-04-01T20:37:32Z",
-            "open_issues": 247,
+            "open_issues": 246,
             "owner": "squizlabs",
             "repo": "PHP_CodeSniffer",
-            "stars": 10761,
+            "stars": 10754,
             "topics": [
               "automation",
               "cli",
@@ -1208,11 +1208,11 @@
             "id": 12499251,
             "language": "Java",
             "license": "LGPL-2.1",
-            "last_commit": "2026-12-02T05:52:06Z",
-            "open_issues": 1181,
+            "last_commit": "2027-01-01T20:36:59Z",
+            "open_issues": 1235,
             "owner": "checkstyle",
             "repo": "checkstyle",
-            "stars": 9679,
+            "stars": 9717,
             "topics": [
               "code-quality",
               "command-line-tool",
@@ -1236,11 +1236,11 @@
             "id": 15639771,
             "language": "TypeScript",
             "license": "ISC",
-            "last_commit": "2026-12-02T07:45:03Z",
-            "open_issues": 29,
+            "last_commit": "2027-01-01T11:55:39Z",
+            "open_issues": 28,
             "owner": "conventional-changelog",
             "repo": "conventional-changelog",
-            "stars": 8536,
+            "stars": 8546,
             "topics": [
               "changelog",
               "git",
@@ -1259,23 +1259,24 @@
           "children": [],
           "repo_info": {
             "archived": false,
-            "description": "Checks Symfony in 3 seconds ⚡ PHP-CS-Fixer + PHP_CodeSniffer in one parallel tool, zero dependencies. PSR-12, PER-CS and Laravel sets ready to use. PHP 7.2–8.5.",
+            "description": "Checks Symfony in 1 seconds ⚡ PHP-CS-Fixer + PHP_CodeSniffer in one parallel tool, zero dependencies. PSR-12, PER-CS and Laravel sets ready to use",
             "homepage": "https://tomasvotruba.com/blog/zen-config-in-ecs",
             "id": 83446927,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2026-11-30T15:34:12Z",
+            "last_commit": "2027-01-01T14:22:00Z",
             "open_issues": 0,
             "owner": "ecsphp",
             "repo": "ecs",
-            "stars": 1640,
+            "stars": 1646,
             "topics": [
               "ci",
               "coding-standard",
               "coding-style",
               "parallel",
               "php",
-              "psr-12"
+              "psr-12",
+              "rust"
             ]
           },
           "first_seen": "2026-08-28T23:01:55.804Z"
@@ -1285,7 +1286,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T11:46:30.930Z",
+    "last_updated": "2027-01-01T20:49:22.566Z",
     "original_repository_info": {
       "archived": false,
       "description": "Programming style, best practices, and coding conventions.",
@@ -1293,11 +1294,11 @@
       "id": 97054975,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-28T01:26:52Z",
-      "open_issues": 0,
+      "last_commit": "2026-12-07T08:04:44Z",
+      "open_issues": 1,
       "owner": "Kristories",
       "repo": "awesome-guidelines",
-      "stars": 11304,
+      "stars": 11383,
       "topics": [
         "awesome",
         "awesome-guidelines",
@@ -1310,7 +1311,7 @@
         "style-guide"
       ]
     },
-    "original_repository_sha": "553dcc7041917205e3264e1e6ffe080a1704836d",
+    "original_repository_sha": "e4954dadcb8f2c73693e7068f3049a332243dc3a",
     "enhanced_repository": "enhansome/enhansome-guidelines",
     "enhanced_repository_description": null,
     "title": "Awesome Guidelines with stars"
