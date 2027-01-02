@@ -174,7 +174,7 @@
                 "open_issues": 94,
                 "owner": "golang-standards",
                 "repo": "project-layout",
-                "stars": 56765,
+                "stars": 56763,
                 "topics": [
                   "go",
                   "golang",
@@ -201,7 +201,7 @@
                 "open_issues": 39,
                 "owner": "uber-go",
                 "repo": "guide",
-                "stars": 17834,
+                "stars": 17833,
                 "topics": [
                   "best-practices",
                   "go",
@@ -234,7 +234,7 @@
                 "open_issues": 172,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 147993,
+                "stars": 147989,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -267,10 +267,10 @@
                 "language": "JavaScript",
                 "license": "MIT",
                 "last_commit": "2024-07-29T07:24:37Z",
-                "open_issues": 125,
+                "open_issues": 126,
                 "owner": "ryanmcdermott",
                 "repo": "clean-code-javascript",
-                "stars": 94629,
+                "stars": 94627,
                 "topics": [
                   "best-practices",
                   "clean-architecture",
@@ -364,7 +364,7 @@
                 "open_issues": 87,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 40007,
+                "stars": 40011,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -396,7 +396,7 @@
                 "open_issues": 87,
                 "owner": "google",
                 "repo": "styleguide",
-                "stars": 40007,
+                "stars": 40011,
                 "topics": [
                   "cpplint",
                   "style-guide",
@@ -505,11 +505,11 @@
                 "id": 724712,
                 "language": "Rust",
                 "license": "Apache-2.0",
-                "last_commit": "2027-01-01T20:23:56Z",
-                "open_issues": 12896,
+                "last_commit": "2027-01-02T18:42:13Z",
+                "open_issues": 12910,
                 "owner": "rust-lang",
                 "repo": "rust",
-                "stars": 122739,
+                "stars": 122805,
                 "topics": [
                   "compiler",
                   "language",
@@ -674,10 +674,10 @@
                 "language": "C",
                 "license": "NOASSERTION",
                 "last_commit": "2026-12-25T14:48:25Z",
-                "open_issues": 426,
+                "open_issues": 427,
                 "owner": "git",
                 "repo": "git",
-                "stars": 65070,
+                "stars": 65091,
                 "topics": [
                   "c",
                   "hacktoberfest",
@@ -735,7 +735,7 @@
                 "open_issues": 39,
                 "owner": "PoshCode",
                 "repo": "PowerShellPracticeAndStyle",
-                "stars": 2447,
+                "stars": 2448,
                 "topics": [
                   "best-practices",
                   "conventions",
@@ -801,10 +801,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-12-28T12:21:50Z",
-                "open_issues": 3,
+                "open_issues": 2,
                 "owner": "shieldfy",
                 "repo": "API-Security-Checklist",
-                "stars": 23398,
+                "stars": 23399,
                 "topics": [
                   "api",
                   "jwt",
@@ -830,7 +830,7 @@
                 "open_issues": 181,
                 "owner": "microsoft",
                 "repo": "api-guidelines",
-                "stars": 23370,
+                "stars": 23371,
                 "topics": [
                   "api",
                   "guidelines",
@@ -860,10 +860,10 @@
                 "language": "MDX",
                 "license": "MIT",
                 "last_commit": "2026-12-06T02:09:53Z",
-                "open_issues": 41,
+                "open_issues": 44,
                 "owner": "thedaviddias",
                 "repo": "Front-End-Checklist",
-                "stars": 75128,
+                "stars": 75139,
                 "topics": [
                   "ai-agent",
                   "ai-agents",
@@ -900,7 +900,7 @@
                 "open_issues": 5,
                 "owner": "bendc",
                 "repo": "frontend-guidelines",
-                "stars": 9140,
+                "stars": 9139,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -921,7 +921,7 @@
                 "open_issues": 23,
                 "owner": "airbnb",
                 "repo": "css",
-                "stars": 6951,
+                "stars": 6952,
                 "topics": []
               },
               "first_seen": "2026-08-28T23:01:55.804Z"
@@ -1052,7 +1052,7 @@
                 "open_issues": 19,
                 "owner": "elsewhencode",
                 "repo": "project-guidelines",
-                "stars": 29379,
+                "stars": 29380,
                 "topics": [
                   "best-practices",
                   "guidelines",
@@ -1119,10 +1119,10 @@
             "language": "Haskell",
             "license": "GPL-3.0",
             "last_commit": "2026-12-09T15:10:54Z",
-            "open_issues": 1101,
+            "open_issues": 1102,
             "owner": "koalaman",
             "repo": "shellcheck",
-            "stars": 40696,
+            "stars": 40716,
             "topics": [
               "bash",
               "developer-tools",
@@ -1184,7 +1184,7 @@
             "open_issues": 246,
             "owner": "squizlabs",
             "repo": "PHP_CodeSniffer",
-            "stars": 10754,
+            "stars": 10751,
             "topics": [
               "automation",
               "cli",
@@ -1208,11 +1208,11 @@
             "id": 12499251,
             "language": "Java",
             "license": "LGPL-2.1",
-            "last_commit": "2027-01-01T20:36:59Z",
-            "open_issues": 1235,
+            "last_commit": "2027-01-02T18:36:36Z",
+            "open_issues": 1248,
             "owner": "checkstyle",
             "repo": "checkstyle",
-            "stars": 9717,
+            "stars": 9718,
             "topics": [
               "code-quality",
               "command-line-tool",
@@ -1240,7 +1240,7 @@
             "open_issues": 28,
             "owner": "conventional-changelog",
             "repo": "conventional-changelog",
-            "stars": 8546,
+            "stars": 8545,
             "topics": [
               "changelog",
               "git",
@@ -1264,11 +1264,11 @@
             "id": 83446927,
             "language": "PHP",
             "license": "MIT",
-            "last_commit": "2027-01-01T14:22:00Z",
+            "last_commit": "2027-01-02T17:58:31Z",
             "open_issues": 0,
             "owner": "ecsphp",
             "repo": "ecs",
-            "stars": 1646,
+            "stars": 1649,
             "topics": [
               "ci",
               "coding-standard",
@@ -1286,7 +1286,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2027-01-01T20:49:22.566Z",
+    "last_updated": "2027-01-02T18:55:57.926Z",
     "original_repository_info": {
       "archived": false,
       "description": "Programming style, best practices, and coding conventions.",

@@ -92,8 +92,8 @@ Programming style, best practices, and coding conventions.
 
 ### Go
 
-* [Go Standard Project Layout](https://github.com/golang-standards/project-layout) ⭐ 56,765 | 🐛 94 | 🌐 Makefile | 📅 2026-04-28 - Basic layout for Go applications.
-* [Uber Go Style Guide](https://github.com/uber-go/guide/blob/master/style.md) ⭐ 17,834 | 🐛 39 | 🌐 Makefile | 📅 2026-04-15 - Patterns and conventions used in Go code at Uber.
+* [Go Standard Project Layout](https://github.com/golang-standards/project-layout) ⭐ 56,763 | 🐛 94 | 🌐 Makefile | 📅 2026-04-28 - Basic layout for Go applications.
+* [Uber Go Style Guide](https://github.com/uber-go/guide/blob/master/style.md) ⭐ 17,833 | 🐛 39 | 🌐 Makefile | 📅 2026-04-15 - Patterns and conventions used in Go code at Uber.
 * [Effective Go](https://go.dev/doc/effective_go) - Idioms and best practices for Go.
 * [Google Go Style Guide](https://google.github.io/styleguide/go/) - Google's coding standards for source code in Go.
 
@@ -114,8 +114,8 @@ Programming style, best practices, and coding conventions.
 
 ### JavaScript
 
-* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) ⭐ 147,993 | 🐛 172 | 🌐 JavaScript | 📅 2026-04-16 - A mostly reasonable approach to JavaScript.
-* [JavaScript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) ⭐ 94,629 | 🐛 125 | 🌐 JavaScript | 📅 2024-07-29 - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
+* [Airbnb JavaScript Style Guide](https://github.com/airbnb/javascript) ⭐ 147,989 | 🐛 172 | 🌐 JavaScript | 📅 2026-04-16 - A mostly reasonable approach to JavaScript.
+* [JavaScript Clean Code](https://github.com/ryanmcdermott/clean-code-javascript) ⭐ 94,627 | 🐛 126 | 🌐 JavaScript | 📅 2024-07-29 - Software engineering principles, from Robert C. Martin's book [Clean Code](https://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882), adapted for JavaScript.
 * [AngularJS Style Guide](https://github.com/mgechev/angularjs-style-guide) ⭐ 4,904 | 🐛 4 | 📅 2019-01-09 - Community-driven set of best practices for AngularJS application development.
 * [Google JavaScript Style Guide](https://google.github.io/styleguide/jsguide.html) - This document serves as the complete definition of Google's coding standards for source code in the JavaScript programming language.
 * [jQuery Core Style Guide](https://contribute.jquery.org/style-guide/js/) - JavaScript style rules for open-source contributors.
@@ -142,7 +142,7 @@ Programming style, best practices, and coding conventions.
 
 ### Markdown
 
-* [Google Markdown Style Guide](https://github.com/google/styleguide/blob/gh-pages/docguide/style.md) ⭐ 40,007 | 🐛 87 | 🌐 Emacs Lisp | 📅 2026-12-31 - Style guide for Google-originated projects using Markdown.
+* [Google Markdown Style Guide](https://github.com/google/styleguide/blob/gh-pages/docguide/style.md) ⭐ 40,011 | 🐛 87 | 🌐 Emacs Lisp | 📅 2026-12-31 - Style guide for Google-originated projects using Markdown.
 * [Markdown Style Guide](https://cirosantilli.com/markdown-style-guide/) - Practical guidelines for writing readable Markdown.
 * [GitLab Markdown Style Guide](https://handbook.gitlab.com/docs/markdown-guide/) - Markdown conventions used in the GitLab handbook.
 
@@ -157,7 +157,7 @@ Programming style, best practices, and coding conventions.
 
 ### Objective-C
 
-* [Google Objective-C Style Guide](https://github.com/google/styleguide/blob/gh-pages/objcguide.md) ⭐ 40,007 | 🐛 87 | 🌐 Emacs Lisp | 📅 2026-12-31 - Objective-C coding standards and conventions.
+* [Google Objective-C Style Guide](https://github.com/google/styleguide/blob/gh-pages/objcguide.md) ⭐ 40,011 | 🐛 87 | 🌐 Emacs Lisp | 📅 2026-12-31 - Objective-C coding standards and conventions.
 
 ### Pascal
 
@@ -199,7 +199,7 @@ Programming style, best practices, and coding conventions.
 
 ### Rust
 
-* [Rust Style Guide](https://github.com/rust-lang/rust/tree/HEAD/src/doc/style-guide/src) ⭐ 122,739 | 🐛 12,896 | 🌐 Rust | 📅 2027-01-01 - Official formatting conventions for Rust code used by rustfmt.
+* [Rust Style Guide](https://github.com/rust-lang/rust/tree/HEAD/src/doc/style-guide/src) ⭐ 122,805 | 🐛 12,910 | 🌐 Rust | 📅 2027-01-02 - Official formatting conventions for Rust code used by rustfmt.
 * [Rust API Guidelines](https://rust-lang.github.io/api-guidelines/) - Guidelines for designing public Rust APIs.
 
 ### Scala
@@ -243,13 +243,13 @@ Programming style, best practices, and coding conventions.
 
 ### Git
 
-* [Few Rules from Git Documentation](https://github.com/git/git/blob/master/Documentation/CodingGuidelines) ⭐ 65,070 | 🐛 426 | 🌐 C | 📅 2026-12-25 - Coding guidelines used in the Git project.
+* [Few Rules from Git Documentation](https://github.com/git/git/blob/master/Documentation/CodingGuidelines) ⭐ 65,091 | 🐛 427 | 🌐 C | 📅 2026-12-25 - Coding guidelines used in the Git project.
 * [Git Style Guide](https://github.com/agis/git-style-guide) ⭐ 5,100 | 🐛 0 | 📅 2022-09-26 - Git usage and style recommendations.
 * [Conventional Branch](https://conventionalbranch.org) - Naming convention for Git branches, with type prefixes such as `feature/` and `bugfix/`.
 
 ### PowerShell
 
-* [The PowerShell Best Practices and Style Guide](https://github.com/PoshCode/PowerShellPracticeAndStyle) ⭐ 2,447 | 🐛 39 | 📅 2023-05-19 - The Unofficial PowerShell Best Practices and Style Guide.
+* [The PowerShell Best Practices and Style Guide](https://github.com/PoshCode/PowerShellPracticeAndStyle) ⭐ 2,448 | 🐛 39 | 📅 2023-05-19 - The Unofficial PowerShell Best Practices and Style Guide.
 
 ## Platforms
 
@@ -263,8 +263,8 @@ Programming style, best practices, and coding conventions.
 
 ### API
 
-* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,398 | 🐛 3 | 📅 2026-12-28 - Checklist of the most important security countermeasures when designing, testing, and releasing your API.
-* [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines) ⭐ 23,370 | 🐛 181 | 📅 2026-10-30 - The Microsoft REST API Guidelines.
+* [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) ⭐ 23,399 | 🐛 2 | 📅 2026-12-28 - Checklist of the most important security countermeasures when designing, testing, and releasing your API.
+* [Microsoft REST API Guidelines](https://github.com/Microsoft/api-guidelines) ⭐ 23,371 | 🐛 181 | 📅 2026-10-30 - The Microsoft REST API Guidelines.
 * [HAL](https://stateless.co/hal_specification.html) - A simple format that gives a consistent and easy way to hyperlink between resources in your API.
 * [JSON API - Recommendations](https://jsonapi.org/recommendations/) - This section contains recommendations for JSON API implementations.
 * [Google Cloud API Design Guide](https://docs.cloud.google.com/apis/design) - A general design guide for networked APIs provided by Google.
@@ -276,9 +276,9 @@ Programming style, best practices, and coding conventions.
 
 ### Frontend Development
 
-* [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 75,128 | 🐛 41 | 🌐 MDX | 📅 2026-12-06 - Pre-launch checklist for front-end projects.
-* [Frontend Guidelines](https://github.com/bendc/frontend-guidelines) ⭐ 9,140 | 🐛 5 | 📅 2023-12-30 - Some HTML, CSS and JS best practices.
-* [Airbnb CSS / Sass Styleguide](https://github.com/airbnb/css) ⭐ 6,951 | 🐛 23 | 📅 2024-06-04 - A mostly reasonable approach to CSS and Sass.
+* [Front-End Checklist](https://github.com/thedaviddias/Front-End-Checklist) ⭐ 75,139 | 🐛 44 | 🌐 MDX | 📅 2026-12-06 - Pre-launch checklist for front-end projects.
+* [Frontend Guidelines](https://github.com/bendc/frontend-guidelines) ⭐ 9,139 | 🐛 5 | 📅 2023-12-30 - Some HTML, CSS and JS best practices.
+* [Airbnb CSS / Sass Styleguide](https://github.com/airbnb/css) ⭐ 6,952 | 🐛 23 | 📅 2024-06-04 - A mostly reasonable approach to CSS and Sass.
 * [CoffeeScript Style Guide](https://github.com/polarmobile/coffeescript-style-guide) ⭐ 1,625 | 🐛 18 | 📅 2018-11-08 - A collection of best-practices and coding conventions for the CoffeeScript programming language.
 * [HTML Style Guide](https://github.com/marcobiedermann/html-style-guide) ⭐ 41 | 🐛 3 | 🌐 TypeScript | 📅 2027-01-01 - A style guide which helps you write better, performant, structured, scalable and maintainable HTML.
 * [CSS Guidelines](https://cssguidelin.es) - High-level advice and guidelines for writing sane, manageable, scalable CSS.
@@ -326,7 +326,7 @@ Programming style, best practices, and coding conventions.
 
 ### Other
 
-* [Project Guidelines](https://github.com/elsewhencode/project-guidelines) ⭐ 29,379 | 🐛 19 | 🌐 JavaScript | 📅 2024-12-09 - A set of best practices for JavaScript projects.
+* [Project Guidelines](https://github.com/elsewhencode/project-guidelines) ⭐ 29,380 | 🐛 19 | 🌐 JavaScript | 📅 2024-12-09 - A set of best practices for JavaScript projects.
 * [CodeQL Coding Standards](https://github.com/github/codeql-coding-standards) ⭐ 238 | 🐛 165 | 🌐 CodeQL | 📅 2026-12-22 - CodeQL queries for checking C and C++ against AUTOSAR and MISRA standards.
 * [Keep a CHANGELOG](https://keepachangelog.com/en/1.1.0/) - Guidelines for writing human-readable project changelogs.
 * [Semantic Versioning](https://semver.org) - Versioning scheme that conveys the meaning of changes through version numbers.
@@ -350,12 +350,12 @@ Programming style, best practices, and coding conventions.
 
 ## Tools
 
-* [ShellCheck](https://github.com/koalaman/shellcheck) ⭐ 40,696 | 🐛 1,101 | 🌐 Haskell | 📅 2026-12-09 - A shell script static analysis tool.
+* [ShellCheck](https://github.com/koalaman/shellcheck) ⭐ 40,716 | 🐛 1,102 | 🌐 Haskell | 📅 2026-12-09 - A shell script static analysis tool.
 * [semantic-release](https://github.com/semantic-release/semantic-release) ⭐ 24,263 | 🐛 407 | 🌐 JavaScript | 📅 2026-12-31 - Automated versioning and publishing from commits.
-* [PHP\_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) ⭐ 10,754 | 🐛 246 | 🌐 PHP | 📅 2024-04-01 - The tool for detecting and fixing the violations of the specified standards in PHP code.
-* [Checkstyle](https://github.com/checkstyle/checkstyle) ⭐ 9,717 | 🐛 1,235 | 🌐 Java | 📅 2027-01-01 - Tool for checking Java source code for adherence to a Code Standard or set of validation rules.
-* [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐ 8,546 | 🐛 28 | 🌐 TypeScript | 📅 2027-01-01 - Generate changelogs from Git commits.
-* [EasyCodingStandard](https://github.com/ecsphp/ecs) ⭐ 1,646 | 🐛 0 | 🌐 PHP | 📅 2027-01-01 - The Easiest Way to Use Any Coding Standard.
+* [PHP\_CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer) ⭐ 10,751 | 🐛 246 | 🌐 PHP | 📅 2024-04-01 - The tool for detecting and fixing the violations of the specified standards in PHP code.
+* [Checkstyle](https://github.com/checkstyle/checkstyle) ⭐ 9,718 | 🐛 1,248 | 🌐 Java | 📅 2027-01-02 - Tool for checking Java source code for adherence to a Code Standard or set of validation rules.
+* [Conventional Changelog](https://github.com/conventional-changelog/conventional-changelog) ⭐ 8,545 | 🐛 28 | 🌐 TypeScript | 📅 2027-01-01 - Generate changelogs from Git commits.
+* [EasyCodingStandard](https://github.com/ecsphp/ecs) ⭐ 1,649 | 🐛 0 | 🌐 PHP | 📅 2027-01-02 - The Easiest Way to Use Any Coding Standard.
 * [Agents.md](https://agents.md) - A simple, open format for guiding coding agents.
 * [ESLint](https://eslint.org/) - The pluggable linting utility for JavaScript and JSX.
 * [JavaScript Standard Style](https://standardjs.com) - One JavaScript Style to Rule Them All.
@@ -365,4 +365,4 @@ Programming style, best practices, and coding conventions.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-02._
